@@ -1,0 +1,23 @@
+# Environment - NEVER commit this
+.env
+
+# Vector store (regenerated from documents)
+vectorstore/
+
+# Uploaded data
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
